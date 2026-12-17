@@ -221,3 +221,15 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# HKB working files — never public
+cache/
+results/
+jraw/
+_archive/
+audit/
+images/
+packs/
+masters/
+components/
+*.xlsx
